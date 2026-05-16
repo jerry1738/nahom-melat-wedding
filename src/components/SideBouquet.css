@@ -1,0 +1,16 @@
+.side-bouquet {
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 80px;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  animation: bouquetIn 1.2s ease 0.8s forwards;
+}
+
+@keyframes bouquetIn {
+  from { opacity: 0; transform: translateY(-50%) translateX(-20px); }
+  to   { opacity: 0.9; transform: translateY(-50%) translateX(0); }
+}

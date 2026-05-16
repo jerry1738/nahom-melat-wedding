@@ -1,0 +1,77 @@
+.calendar-section {
+  padding: 24px 0 28px;
+  text-align: center;
+}
+
+.calendar-card {
+  max-width: 300px;
+  margin: 0 auto;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(201,184,140,0.25);
+  border-radius: 12px;
+  padding: 20px 16px;
+  backdrop-filter: blur(6px);
+}
+
+.calendar-header-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 8px;
+}
+
+.cal-day-name {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 4px 0;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.cal-cell {
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  text-align: center;
+  padding: 8px 4px;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+}
+
+.cal-cell.blank {
+  visibility: hidden;
+}
+
+.cal-cell.wedding-day {
+  color: var(--white);
+  background: var(--olive);
+  font-weight: 700;
+  box-shadow: 0 2px 12px rgba(74,93,58,0.35);
+  animation: dayPulse 2s ease-in-out infinite;
+}
+
+.heart-mark {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  opacity: 0.8;
+}
+
+@keyframes dayPulse {
+  0%, 100% { box-shadow: 0 2px 12px rgba(74,93,58,0.35); }
+  50%      { box-shadow: 0 2px 20px rgba(74,93,58,0.55); }
+}

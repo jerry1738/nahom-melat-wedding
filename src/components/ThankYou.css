@@ -1,0 +1,160 @@
+/* ══════════════════════════════════════════════
+   THANK YOU SECTION
+   ══════════════════════════════════════════════ */
+.thankyou-section {
+  padding: 40px 0 20px;
+  text-align: center;
+  position: relative;
+}
+
+.thankyou-floral {
+  width: min(80%, 260px);
+  margin: 0 auto 8px;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.8s ease;
+}
+
+.thankyou-floral.bottom {
+  margin: 16px auto 0;
+}
+
+.thankyou-section.in-view .thankyou-floral {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Content */
+.thankyou-content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease 0.2s;
+}
+
+.thankyou-section.in-view .thankyou-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.thankyou-pre {
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-style: italic;
+  opacity: 0.7;
+  margin-bottom: 4px;
+}
+
+.thankyou-title {
+  font-family: var(--font-script);
+  font-size: 3rem;
+  color: var(--olive);
+  font-weight: 400;
+  margin-bottom: 4px;
+  line-height: 1.1;
+}
+
+.thankyou-subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+/* Floating hearts */
+.thankyou-hearts {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  height: 30px;
+  align-items: center;
+}
+
+.floating-heart {
+  font-size: 0.9rem;
+  color: var(--olive-light);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  animation: none;
+}
+
+.thankyou-section.in-view .floating-heart {
+  opacity: 0.6;
+  animation: floatHeart 3s ease-in-out infinite;
+}
+
+.floating-heart.lg {
+  font-size: 1.4rem;
+  color: var(--olive);
+}
+
+.thankyou-section.in-view .floating-heart.lg {
+  opacity: 0.8;
+}
+
+@keyframes floatHeart {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.5; }
+  50%      { transform: translateY(-8px) scale(1.15); opacity: 0.9; }
+}
+
+.thankyou-message {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 280px;
+  margin: 0 auto 24px;
+  opacity: 0;
+  transition: opacity 0.8s ease 0.5s;
+}
+
+.thankyou-section.in-view .thankyou-message {
+  opacity: 0.85;
+}
+
+/* Names */
+.thankyou-names {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.8s ease 0.7s;
+}
+
+.thankyou-section.in-view .thankyou-names {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.thankyou-n,
+.thankyou-m {
+  font-family: var(--font-script);
+  font-size: 2rem;
+  color: var(--olive);
+}
+
+.thankyou-amp {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--olive-light);
+  opacity: 0.6;
+}
+
+.thankyou-date {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  letter-spacing: 4px;
+  color: var(--text-muted);
+  opacity: 0;
+  transition: opacity 0.8s ease 0.9s;
+}
+
+.thankyou-section.in-view .thankyou-date {
+  opacity: 0.6;
+}

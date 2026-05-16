@@ -1,0 +1,23 @@
+.petals-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.petal {
+  position: absolute;
+  background: radial-gradient(ellipse, #f5f0e8 30%, transparent 70%);
+  border-radius: 50% 0 50% 0;
+  opacity: 0;
+  animation: petalFall linear infinite;
+}
+
+@keyframes petalFall {
+  0%   { opacity: 0; transform: translateY(-20px) rotate(0deg) translateX(0); }
+  10%  { opacity: 0.5; }
+  50%  { transform: translateY(50dvh) rotate(180deg) translateX(30px); }
+  90%  { opacity: 0.3; }
+  100% { opacity: 0; transform: translateY(100dvh) rotate(360deg) translateX(-20px); }
+}

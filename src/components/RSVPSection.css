@@ -1,0 +1,163 @@
+.rsvp-section {
+  padding: 24px 0 28px;
+  text-align: center;
+}
+
+.rsvp-form {
+  max-width: 300px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(201,184,140,0.3);
+  border-radius: 6px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--olive-light);
+  box-shadow: 0 0 0 3px rgba(74,93,58,0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  padding: 10px 14px;
+  border: 1px solid rgba(201,184,140,0.25);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.4);
+}
+
+.radio-label.selected {
+  border-color: var(--olive);
+  background: rgba(74,93,58,0.06);
+}
+
+.radio-label input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--gold-soft);
+  position: relative;
+  flex-shrink: 0;
+  transition: border-color 0.3s ease;
+}
+
+.radio-label.selected .radio-custom {
+  border-color: var(--olive);
+}
+
+.radio-label.selected .radio-custom::after {
+  content: '';
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--olive);
+}
+
+.rsvp-submit {
+  width: 100%;
+  background: var(--olive);
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(74,93,58,0.3);
+  margin-top: 8px;
+}
+
+.rsvp-submit:hover {
+  background: var(--olive-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(74,93,58,0.4);
+}
+
+/* Thank you state */
+.rsvp-thank-you {
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.thank-you-icon {
+  font-size: 2.5rem;
+  color: var(--olive);
+  display: block;
+  margin-bottom: 12px;
+  animation: heartBeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.15); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+  60% { transform: scale(1); }
+}
+
+.thank-you-text {
+  font-family: var(--font-script);
+  font-size: 1.6rem;
+  color: var(--olive);
+  margin-bottom: 6px;
+}
+
+.thank-you-sub {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-style: italic;
+}

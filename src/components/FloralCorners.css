@@ -1,0 +1,39 @@
+.floral-corner {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  animation: floralIn 1s ease forwards;
+}
+
+.floral-top-left     { top: 0;    left: 0;   animation-delay: 0.5s; }
+.floral-top-right    { top: 0;    right: 0;  animation-delay: 0.7s; transform: scaleX(-1); }
+.floral-bottom-left  { bottom: 0; left: 0;   animation-delay: 0.9s; transform: scaleY(-1); }
+.floral-bottom-right { bottom: 0; right: 0;  animation-delay: 1.1s; transform: scale(-1, -1); }
+
+@keyframes floralIn {
+  from { opacity: 0; transform: scale(0.7); }
+  to   { opacity: 1; }
+}
+
+/* Preserve mirror transforms after animation */
+.floral-top-right.floral-corner    { animation-name: floralInMirrorX; }
+.floral-bottom-left.floral-corner  { animation-name: floralInMirrorY; }
+.floral-bottom-right.floral-corner { animation-name: floralInMirrorXY; }
+
+@keyframes floralInMirrorX {
+  from { opacity: 0; transform: scaleX(-1) scale(0.7); }
+  to   { opacity: 1; transform: scaleX(-1); }
+}
+
+@keyframes floralInMirrorY {
+  from { opacity: 0; transform: scaleY(-1) scale(0.7); }
+  to   { opacity: 1; transform: scaleY(-1); }
+}
+
+@keyframes floralInMirrorXY {
+  from { opacity: 0; transform: scale(-1, -1) scale(0.7); }
+  to   { opacity: 1; transform: scale(-1, -1); }
+}
