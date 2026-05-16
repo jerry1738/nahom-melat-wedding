@@ -90,7 +90,7 @@ export default function InvitationScreen({ onBack }) {
           {/* Footer */}
           <div className="footer-info">
             <p className="contact-text">For any questions, please contact us at:</p>
-            <a href="mailto:chamberlainwedding@gmail.com" className="contact-email">chamberlainwedding@gmail.com</a>
+            <p className="contact-email">Dir Developers</p>
             <p className="with-love">With love, Nahom &amp; Melat</p>
           </div>
 
